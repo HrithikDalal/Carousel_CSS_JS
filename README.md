@@ -1,3 +1,7 @@
+# Carousel (WP REST API Slideshow)
+
+> ⚠️ **Not maintained — archived portfolio project.** Built in 2020 as the rtCamp Front End Engineer assignment: a dependency-free single-page slideshow in pure CSS/JS that pulls posts from any WordPress site's REST API, with autoplay, keyboard navigation, and touch/swipe support. Archived August 2026.
+
 ### Live Code
 
 https://hrithikdark.github.io/rtCamp_FrontEndEngineer_Assignment/
