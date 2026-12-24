@@ -4,7 +4,7 @@
 
 ### Live Code
 
-https://hrithikdark.github.io/rtCamp_FrontEndEngineer_Assignment/
+https://hrithikdalal.github.io/Carousel_CSS_JS/
 
 ### rtcamp Front End Engineer Assignemt
 
